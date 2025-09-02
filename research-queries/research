@@ -1,0 +1,22 @@
+--Searches for specific column names
+SELECT table_name, column_name
+from all_tab_columns
+where column_name = 'Column-Name'
+and owner = 'BRASS_ADMIN'
+
+--Searches all procedures/packages
+SELECT *
+FROM VIEW_PROCEDURES
+WHERE OWNER = 'BRASS_ADMIN'
+  AND TYPE = 'PACKAGE BODY'
+  AND TEXT LIKE '%Text-Search%'
+  AND NAME = 'Package-Name'
+ORDER BY NAME, LINE
+
+--Searches through specific functions
+SELECT TEXT
+  FROM ALL_SOURCE
+ WHERE OWNER = 'SYS'
+   AND NAME = 'Function-Name'
+   AND TYPE = 'FUNCTION'
+ ORDER BY LINE;

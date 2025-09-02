@@ -1,0 +1,2 @@
+select * 
+from BRASS_ADMIN.CERT_OF_TITLE

@@ -1,0 +1,9 @@
+select la.*
+from BRASS_ADMIN.URBAN_LND_ADJ la
+inner join URBAN_LND_CHAR u
+	on u.ROLL_CHAR_ID = la.ROLL_CHAR_ID
+	and u.ULND_SEQ_NO = la.ULND_SEQ_NO
+inner join BRASS_ADMIN.ROLL_CHARACTERISTICS rc
+	on rc.ROLL_CHAR_ID = u.ROLL_CHAR_ID
+	and rc.ROLL_CHAR_TYP = 'ACTV'
+	and rc.REFERENCE_YEAR = 2023

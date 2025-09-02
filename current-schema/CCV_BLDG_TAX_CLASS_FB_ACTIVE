@@ -1,0 +1,9 @@
+select tc.*
+from BRASS_ADMIN.BLDG_TAX_CLASS tc
+inner join BRASS_ADMIN.BUILDING b
+	on b.BLDG_ID = tc.BLDG_ID
+	and b.BLDG_DESIG = 'FB'
+inner join BRASS_ADMIN.ROLL_CHARACTERISTICS rc
+	on rc.ROLL_CHAR_ID = b.ROLL_CHAR_ID
+	and rc.ROLL_CHAR_TYP = 'ACTV'
+	and rc.REFERENCE_YEAR = 2023

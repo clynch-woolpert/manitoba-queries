@@ -1,0 +1,9 @@
+select b.*
+from BRASS_ADMIN.BUILDING b
+inner join BRASS_ADMIN.ROLL_CHARACTERISTICS rc
+	on rc.ROLL_CHAR_ID = b.ROLL_CHAR_ID
+	and rc.ROLL_CHAR_TYP = 'ACTV'
+	and rc.REFERENCE_YEAR = 2023
+where b.BLDG_DESIG = 'RB'
+
+--Destination Filter: BLDG_DESIG = 'RB'

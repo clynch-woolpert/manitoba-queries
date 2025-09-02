@@ -1,0 +1,5 @@
+select *
+from BRASS_ADMIN.REMARKS
+where REMARK_DT >= TO_DATE('2020-01-01','YYYY-MM-DD')
+
+--Destination Filter: REMARK_DT >= TO_DATE('2020-01-01','YYYY-MM-DD')

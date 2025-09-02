@@ -1,0 +1,9 @@
+select l.*
+from BRASS_ADMIN.NONARBL_LND_CHAR l
+inner join BRASS_ADMIN.ROLL_CHARACTERISTICS rc
+	on rc.ROLL_CHAR_ID = l.ROLL_CHAR_ID
+	and rc.ROLL_CHAR_TYP = 'ACTV'
+	and rc.REFERENCE_YEAR = 2023
+where l.LAND_DESIG = 'TL'
+
+--Destination Filter: LAND_DESIG = 'TL'

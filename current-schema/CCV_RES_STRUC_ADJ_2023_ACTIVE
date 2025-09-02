@@ -1,0 +1,12 @@
+select a.*
+from BRASS_ADMIN.RES_STRUC_ADJ_2023 a
+inner join BRASS_ADMIN.RES_STRUC_CHAR s
+	on s.BLDG_ID = a.BLDG_ID
+	and s.STRUC_NO = a.STRUC_NO
+inner join BRASS_ADMIN.BUILDING b
+	on b.BLDG_ID = s.BLDG_ID
+	and b.BLDG_DESIG = 'RB'
+inner join BRASS_ADMIN.ROLL_CHARACTERISTICS rc
+	on rc.ROLL_CHAR_ID = b.ROLL_CHAR_ID
+	and rc.ROLL_CHAR_TYP = 'ACTV'
+	and rc.REFERENCE_YEAR = 2023

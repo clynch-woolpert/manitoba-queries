@@ -1,0 +1,8 @@
+select r.*,
+    (r.MUNI_NO || ' - ' || m.MUNI_NAME || ' - ' || r.ROLL_NO_TYP) as CC_GROUP
+from BRASS_ADMIN.ROLL r
+left join BRASS_ADMIN.MUNICIPALITY m
+	on m.MUNI_NO = r.MUNI_NO
+where r.ROLL_STATUS_CD = 'OPEN' and r.ROLL_NO_TYP in ('B','R')
+
+--Destination Filter: ROLL_STATUS_CD = 'OPEN' AND ROLL_NO_TYP IN ('B','R') AND MUNI_NO IN (129, 930, 400, 411, 465, 175)
